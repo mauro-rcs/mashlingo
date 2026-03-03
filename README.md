@@ -1,2 +1,4 @@
 # mashlingo
-MashLingo Teste
+Mashlingo é um software de aprendizagem de idiomas que usa um método freiriano. O aplicativo busca utilizar o ambiente do usuário, seu propósito para aprender um idioma, seu conhecimento cultural e entre outras personalizações para facilitar seu aprendizado, de maneira que o usuário consiga memorizar e aprender o idioma de maneira adequada à sua intenção de uso. Mashlingo conta, principalmente, com lições de gramática e áudio, além de incentivar o consumo cultural e acadêmico do idioma aprendido, que é incluído nas lições. Mashlingo inclui a função de adicionar amigos e contagem de pontos por lição correta. É projetado para ser minimalista e acessível, que também facilita seu uso.
+No quesito de ferramentas, pretendemos utilizar HTML, PHP, Tailwind e Laravel com integração de IA generativa para revisão de texto.
+
